@@ -25,3 +25,15 @@ logs/
 .venv/
 venv/
 wandb/
+
+# Local experiments and generated artifacts
+/configs/
+/experiments/
+/runs/
+*.log
+*.pkl
+*.jsonl
+split.json
+semantic_ids.json
+ranked_results.json
+*_summary*.json
